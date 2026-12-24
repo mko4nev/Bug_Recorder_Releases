@@ -1,17 +1,17 @@
 {
   "app_id": "Bug_Recorder_1C",
   "artifact": {
-    "blob_sha": "eb375fe44613d2c0512cf90f59b96fae987a1a7c",
+    "blob_sha": "2d31e549b4ac39a116f6c724c121f053ff9ffead",
     "launcher": {
       "Bug_Recorder_1C.bat": "b4b8dfad3859f8dcf051a7f17d1d10e2a452e6588281b068297729ba65ca4d8e",
       "manage.py": "90bf0868132bc225fa9f5f138022ec8b3d2e4f34b9dcf202a54a3ccca7bd73a0"
     },
-    "payload": "Bug_Recorder_1C/versions/0.1.108",
-    "sha256": "3972cd1b18da5d197a9d3c23078cba4a3f68b7045f657675a22759339a0c9ba7",
-    "size": 752277
+    "payload": "Bug_Recorder_1C/versions/0.1.109",
+    "sha256": "ec958b67794b587238234b71bc4dd0463d11a32ef30b87fe591673b2850f4bc3",
+    "size": 754129
   },
   "artifact_ready": true,
   "ready": false,
-  "version": "0.1.108",
-  "signature": "HL2rKtDnDHvHhSzEv9gxKe+JNhyf6D7OmdZKbVp2cYSop6zEPFvq4XQixoVjjSh9cpkIoUJZIccVdwjqXuhbKdRc/lGAbVAQmn990iSIxOOke2UTv3gTJlr116phju/k4HUp/I6LAy8hUh+k3QcaMaZRpxesgb69KRqgmcAdsxugq2gYlFRHzQXNrLtOnAdfj6Sdw4dMU1lsgIu1J8AIt6UhO9/pWhFSdg5TJqlLDHXhsnuHnJxvc37ohYEPDVpkLoPur91u4wsZVMQqQ2AcBLLlXo/0VqqHzFgbT6G0F5tLN4iLJ4qFkSwVQnqoV9deAtaXNOjbfF2pHNH1oJKb3+KdOPmzHjYn+NpJRSh0KPUD49/UDN8IyuKJFLVomgbzml2iADU8y8EXDIhTpD3iezdvnO0NyMbO2QaLPIS9FCvM0VeWgMcloItEr/78rbrwW0zzvfD6BIxxS9KbcDcaz0NlE4vZFw6mSaL/9kGQXGyMU922e+xz6hU5jjY28AvO"
+  "version": "0.1.109",
+  "signature": "JQ6U/KYqFAkiffy8Iigsxx7ccqR2FxSLxNYPLTDd1Ji7zNgSsEBmG5gA48O1IVZvuPkcLHlhDRi2M0JbFE6jXc4MUtbfBFC7eDM5OZnHsvy4dMUc8Z3fmlgiqEvKjKERcMIQqYKo8ujO9/y0P6mg8SO/Bv3ytCf4ih7DKntD8S7dE+Hu3MlvoNR632hxk9gQJUdiQfMtXMpLg9M8hWfpp/RZpHeHbauzC8CVw7japRidNlfYhNkn1/b1JwhsThkYXOfay4mN+v3LDuQxwd7XUannRaIWKS1oqCl4xEHVonJwTN7QMV6oVt3vykpVMjod/VV0f7LS3e4wPcnYuhPUw5J93lkUmby/SL7+ncrHy2F/uEKI/PeubLHNd4Ca06MCZi7K+SIX7uTOUC5zd09xNqgGJQR8SvvpJAFdk6TlPSnnj24rdKVxvEEzmSRL5RY4Op1FOYti4GxO3xIguo4oyw7qM/jtpm2YK9CX6DhbSfPosF1G1B3ayoUwYZAnAZCd"
 }
